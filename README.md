@@ -9,8 +9,11 @@ frontend and the backend.
 ## Tech Stack
 
 **Frontend:** JavaScript, HTML, CSS, React  
+
 **Backend:** C#, JavaScript (Node.js)
+
 **Tools:** Git, GitHub
+
 **Also** Little have knowledge in Python, C and C++ 
 
 ## Experience & Role
@@ -18,7 +21,6 @@ frontend and the backend.
 - Experienced in working with **AI tools** in development.
 - In team projects, my role is mostly focused on **detailed work** — 
   both on the backend and the frontend.
-
 - In solo projects also have experience. 
 
 ## Projects
