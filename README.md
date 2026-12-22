@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Daniil Zhuravlenko
 
-<!--
-**zhuravlenko/zhuravlenko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A 3rd-year student at **NTU "KhPI"**. I build web and desktop applications 
+and enjoy team projects where I can dive deep into details — both on the 
+frontend and the backend.
 
-Here are some ideas to get you started:
+## Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Frontend:** JavaScript, HTML, CSS  
+**Backend:** C#, JavaScript (Node.js)  
+**Tools:** Git, GitHub  
+
+## Experience & Role
+
+- Experienced in working with **AI tools** in development.
+- In team projects, my role is mostly focused on **detailed work** — 
+  both on the backend and the frontend.
+
+## Projects
+
+- **[Chronos](https://github.com/zhuravlenko/Chronos)** — web calendar for 
+  planning meetings, tasks, and notifications (JavaScript)
+- **[Usof](https://github.com/zhuravlenko/Usof)** — web application for 
+  discussions in a post-based format (JavaScript)
+- **[MarvelGame](https://github.com/zhuravlenko/MarvelGame)** — web application 
+  for a Marvel-style card game (JavaScript)
+- **[Uchat](https://github.com/zhuravlenko/Uchat)** — C# application for 
+  communication, similar to Telegram
+
+## Contact Me
+
+-  Telegram: [@dnl_zh](https://t.me/dnl_zh)
+-  LinkedIn: [Daniil Zhuravlenko](https://www.linkedin.com/in/daniil-zhuravlenko-b60539348/)
+-  Steam: [profile](https://steamcommunity.com/profiles/76561198852740235/) (for dota xD ( max mmr - top 4k ladder) )
