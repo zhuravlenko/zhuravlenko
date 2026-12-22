@@ -1,6 +1,6 @@
 # Hi, I'm Daniil Zhuravlenko
 
-<img width="7680" height="4320" alt="wallpaperflare com_wallpaper" src="https://github.com/user-attachments/assets/55099038-9c2e-440d-99fa-f5e664193746" />
+<img width="1600" height="900" alt="i" src="https://github.com/user-attachments/assets/ecedbc1c-dfa6-4978-9eeb-4d3f28476212" />
 
 A 3rd-year student at **NTU "KhPI"**. I build web and desktop applications 
 and enjoy team projects where I can dive deep into details — both on the 
@@ -9,7 +9,6 @@ frontend and the backend.
 ## Tech Stack
 
 **Frontend:** JavaScript, HTML, CSS, React  
-
 **Backend:** C#, JavaScript (Node.js)
 **Tools:** Git, GitHub  
 
@@ -32,7 +31,9 @@ frontend and the backend.
 
 
 ## Contact Me
-<img width="640" height="640" alt="photo_2026-12-20_14-43-32" src="https://github.com/user-attachments/assets/0b7e62aa-372d-4c0c-91f4-9359b771602f" />
+
+<img width="698" height="917" alt="13375f0325261e0923daf79fa9e61ca4" src="https://github.com/user-attachments/assets/7295ef83-cc43-4f5d-823c-249da489d8bf" />
+
 -  Telegram: [@dnl_zh](https://t.me/dnl_zh)
 -  LinkedIn: [Daniil Zhuravlenko](https://www.linkedin.com/in/daniil-zhuravlenko-b60539348/)
 -  Steam: [profile](https://steamcommunity.com/profiles/76561198852740235/) (for dota xD ( max mmr - top 4k ladder) )
