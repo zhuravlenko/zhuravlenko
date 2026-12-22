@@ -1,5 +1,7 @@
 # Hi, I'm Daniil Zhuravlenko
 
+<img width="1200" height="675" alt="02c54d7a778fe6df58f489fc6fc8ceaf" src="https://github.com/user-attachments/assets/9b349d94-7fdc-413a-9a18-74e6a5bf53a3" />
+
 A 3rd-year student at **NTU "KhPI"**. I build web and desktop applications 
 and enjoy team projects where I can dive deep into details — both on the 
 frontend and the backend.
