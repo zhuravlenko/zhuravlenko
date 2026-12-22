@@ -10,24 +10,26 @@ frontend and the backend.
 
 **Frontend:** JavaScript, HTML, CSS, React  
 **Backend:** C#, JavaScript (Node.js)
-**Tools:** Git, GitHub  
+**Tools:** Git, GitHub
+**Also** Little have knowledge in Python, C and C++ 
 
 ## Experience & Role
 
 - Experienced in working with **AI tools** in development.
 - In team projects, my role is mostly focused on **detailed work** — 
   both on the backend and the frontend.
+- In solo projects also have experience. 
 
 ## Projects
 
 - **[Chronos](https://github.com/zhuravlenko/Chronos)** — web calendar for 
-  planning meetings, tasks, and notifications (JavaScript)
+  planning meetings, tasks, and notifications (JavaScript) (Team: 3, in the third year)
 - **[Usof](https://github.com/zhuravlenko/Usof)** — web application for 
-  discussions in a post-based format (JavaScript)
+  discussions in a post-based format (JavaScript) (Solo, in the third year) 
 - **[MarvelGame](https://github.com/zhuravlenko/MarvelGame)** — web application 
-  for a Marvel-style card game (JavaScript)
+  for a Marvel-style card game (JavaScript) (Team: 3, in the second year)
 - **[Uchat](https://github.com/zhuravlenko/Uchat)** — C# application for 
-  communication, similar to Telegram
+  communication, similar to Telegram (Team: 6, in the second year)
 
 
 ## Contact Me
