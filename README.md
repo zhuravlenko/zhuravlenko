@@ -14,7 +14,7 @@ frontend and the backend.
 
 **Tools:** Git, GitHub
 
-**Also** Little have knowledge in Python, C and C++ 
+**Also** have basic knowledge of Python, C and C++
 
 ## Experience & Role
 
@@ -26,13 +26,13 @@ frontend and the backend.
 ## Projects
 
 - **[Chronos](https://github.com/zhuravlenko/Chronos)** — web calendar for 
-  planning meetings, tasks, and notifications (JavaScript) (Team: 3, in the third year)
+  planning meetings, tasks, and notifications (JavaScript, React , MongoDB) (Team: 3, in the third year)
 - **[Usof](https://github.com/zhuravlenko/Usof)** — web application for 
-  discussions in a post-based format (JavaScript) (Solo, in the third year) 
+  discussions in a post-based format (JavaScript, React , MySql) (Solo, in the third year) 
 - **[MarvelGame](https://github.com/zhuravlenko/MarvelGame)** — web application 
-  for a Marvel-style card game (JavaScript) (Team: 3, in the second year)
+  for a Marvel-style card game (JavaScript, SQL) (Team: 3, in the second year)
 - **[Uchat](https://github.com/zhuravlenko/Uchat)** — C# application for 
-  communication, similar to Telegram (Team: 6, in the second year)
+  communication, similar to Telegram (Database: SQL) (Team: 6, in the second year)
 
 
 ## Contact Me
