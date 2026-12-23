@@ -2,9 +2,13 @@
 
 <img width="1600" height="900" alt="i" src="https://github.com/user-attachments/assets/ecedbc1c-dfa6-4978-9eeb-4d3f28476212" />
 
-A 3rd-year student at **NTU "KhPI"**. I build web and desktop applications 
-and enjoy team projects where I can dive deep into details — both on the 
-frontend and the backend.
+A 3rd-year student at NTU "KhPI". I build web and desktop applications and enjoy team 
+projects where I can dive deep into details — both on the frontend and the backend. 
+I'm still growing as a developer: I don't know everything yet, but 
+I'm comfortable researching, googling, and figuring things out 
+as I go — and I plan to keep building on my foundation. English: A2–B1, actively improving.
+
+
 
 ## Tech Stack
 
@@ -12,7 +16,9 @@ frontend and the backend.
 
 **Backend:** C#, JavaScript (Node.js)
 
-**Tools:** Git, GitHub
+**Database** MongoDB, MySQL, SQL
+
+**Tools:** Git, GitHub, Doker
 
 **Also** have basic knowledge of Python, C and C++
 
@@ -21,7 +27,8 @@ frontend and the backend.
 - Experienced in working with **AI tools** in development.
 - In team projects, my role is mostly focused on **detailed work** — 
   both on the backend and the frontend.
-- In solo projects also have experience. 
+- In solo projects also have experience.
+- I would also like to note that, in my projects, I generally try to devote more time to planning and research, in order to minimize mistakes. 
 
 ## Projects
 
