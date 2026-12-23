@@ -16,11 +16,11 @@ as I go — and I plan to keep building on my foundation. English: A2–B1, acti
 
 **Backend:** C#, JavaScript (Node.js)
 
-**Database** MongoDB, MySQL, SQL
+**Database:** MongoDB, MySQL, SQL
 
 **Tools:** Git, GitHub, Doker
 
-**Also** have basic knowledge of Python, C and C++
+**Also:** have basic knowledge of Python, C and C++
 
 ## Experience & Role
 
