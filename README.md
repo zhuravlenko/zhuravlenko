@@ -32,6 +32,8 @@ as I go — and I plan to keep building on my foundation. English: A2–B1, acti
 
 ## Projects
 
+**The Main Projects**
+
 - **[Chronos](https://github.com/zhuravlenko/Chronos)** — web calendar for 
   planning meetings, tasks, and notifications (JavaScript, React , MongoDB) (Team: 3, in the third year)
 - **[Usof](https://github.com/zhuravlenko/Usof)** — web application for 
@@ -40,6 +42,12 @@ as I go — and I plan to keep building on my foundation. English: A2–B1, acti
   for a Marvel-style card game (JavaScript, SQL) (Team: 3, in the second year)
 - **[Uchat](https://github.com/zhuravlenko/Uchat)** — C# application for 
   communication, similar to Telegram (Database: SQL) (Team: 6, in the second year)
+
+**Also**
+
+- **[Labs_and_Tasks](https://github.com/zhuravlenko/Labs_and_Tasks)** —  Small laboratory
+assignments that address specific problems,along with some interesting tasks and even a project
+called "EndGame"—a 2D casino-style game.
 
 
 ## Contact Me
